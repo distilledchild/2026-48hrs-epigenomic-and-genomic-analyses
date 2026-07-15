@@ -1,0 +1,4 @@
+metric	value
+unique_gene_id_starting_with_ENSG	60609
+unique_transcript_id_starting_with_ENST	108610
+unique_transcript_type	42

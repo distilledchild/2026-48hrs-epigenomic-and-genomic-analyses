@@ -1,0 +1,71 @@
+Warning: /work/chrom_hg19.sizes not found. Look into the annotation folder ...
+Warning: /work/HindIII_resfrag_hg19.bed not found. Look into the annotation folder ...
+
+Run HiC-Pro 3.0.0
+--------------------------------------------
+Thu Jul 16 02:14:41 UTC 2026
+Bowtie2 alignment step1 ...
+Logs: logs/dixon_2M/mapping_step1.log
+Logs: logs/dixon_2M_2/mapping_step1.log
+
+--------------------------------------------
+Thu Jul 16 02:15:37 UTC 2026
+Bowtie2 alignment step2 ...
+Logs: logs/dixon_2M/mapping_step2.log
+Logs: logs/dixon_2M_2/mapping_step2.log
+
+--------------------------------------------
+Thu Jul 16 02:15:51 UTC 2026
+Combine R1/R2 alignment files ...
+Logs: logs/dixon_2M/mapping_combine.log
+Logs: logs/dixon_2M_2/mapping_combine.log
+
+--------------------------------------------
+Thu Jul 16 02:15:53 UTC 2026
+Mapping statistics for R1 and R2 tags ...
+Logs: logs/dixon_2M/mapping_stats.log
+Logs: logs/dixon_2M_2/mapping_stats.log
+
+--------------------------------------------
+Thu Jul 16 02:15:54 UTC 2026
+Pairing of R1 and R2 tags ...
+Logs: logs/dixon_2M/mergeSAM.log
+Logs: logs/dixon_2M_2/mergeSAM.log
+
+--------------------------------------------
+Thu Jul 16 02:16:02 UTC 2026
+Assign alignments to restriction fragments ...
+Logs: logs/dixon_2M/mapped_2hic_fragments.log
+Logs: logs/dixon_2M_2/mapped_2hic_fragments.log
+
+--------------------------------------------
+Thu Jul 16 02:16:45 UTC 2026
+Merge chunks from the same sample ...
+Logs: logs/dixon_2M/merge_valid_interactions.log
+Logs: logs/dixon_2M_2/merge_valid_interactions.log
+
+--------------------------------------------
+Thu Jul 16 02:16:45 UTC 2026
+Merge stat files per sample ...
+Logs: logs/dixon_2M/merge_stats.log
+Logs: logs/dixon_2M_2/merge_stats.log
+
+--------------------------------------------
+Thu Jul 16 02:16:45 UTC 2026
+Run quality checks for all samples ...
+Logs: logs/dixon_2M/make_Rplots.log
+Logs: logs/dixon_2M_2/make_Rplots.log
+
+--------------------------------------------
+Thu Jul 16 02:16:57 UTC 2026
+Generate binned matrix files ...
+Logs: logs/dixon_2M/build_raw_maps.log
+Logs: logs/dixon_2M_2/build_raw_maps.log
+
+--------------------------------------------
+Thu Jul 16 02:16:57 UTC 2026
+Run ICE Normalization ...
+Logs: logs/dixon_2M/ice_500000.log
+Logs: logs/dixon_2M/ice_1000000.log
+Logs: logs/dixon_2M_2/ice_500000.log
+Logs: logs/dixon_2M_2/ice_1000000.log

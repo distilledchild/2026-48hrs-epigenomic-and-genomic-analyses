@@ -1,0 +1,49 @@
+preference SAM.COLOR_BY BASE_MODIFICATION_2COLOR
+preference BASEMOD.THRESHOLD 0.66
+preference BASEMOD.GROUP_BY_STRAND false
+preference SAM.DOWNSAMPLE_READS false
+preference SAM.SHOW_COV_TRACK false
+setSleepInterval 1000
+maxPanelHeight 1400
+snapshotDirectory __REPO_DIR__/quiz6/figures/igv
+new
+genome __REPO_DIR__/quiz6/input/hg38_chr1_chr8_chr15.fa
+load __REPO_DIR__/quiz6/output/regions/region_1.chr8_37747474_37748570.HP1.bam
+load __REPO_DIR__/quiz6/output/regions/region_1.chr8_37747474_37748570.HP2.bam
+goto chr8:37747474-37748570
+expand
+scrollToTop
+snapshot region_1.chr8_37747474_37748570.HP1_vs_HP2.IGV.png
+new
+genome __REPO_DIR__/quiz6/input/hg38_chr1_chr8_chr15.fa
+load __REPO_DIR__/quiz6/output/regions/region_2.chr8_142670377_142670384.HP1.bam
+load __REPO_DIR__/quiz6/output/regions/region_2.chr8_142670377_142670384.HP2.bam
+goto chr8:142670377-142670384
+expand
+scrollToTop
+snapshot region_2.chr8_142670377_142670384.HP1_vs_HP2.IGV.png
+new
+genome __REPO_DIR__/quiz6/input/hg38_chr1_chr8_chr15.fa
+load __REPO_DIR__/quiz6/output/regions/region_3.chr15_23039853_23039919.HP1.bam
+load __REPO_DIR__/quiz6/output/regions/region_3.chr15_23039853_23039919.HP2.bam
+goto chr15:23039853-23039919
+expand
+scrollToTop
+snapshot region_3.chr15_23039853_23039919.HP1_vs_HP2.IGV.png
+new
+genome __REPO_DIR__/quiz6/input/hg38_chr1_chr8_chr15.fa
+load __REPO_DIR__/quiz6/output/regions/region_4.chr1_36450238_36451005.HP1.bam
+load __REPO_DIR__/quiz6/output/regions/region_4.chr1_36450238_36451005.HP2.bam
+goto chr1:36450238-36451005
+expand
+scrollToTop
+snapshot region_4.chr1_36450238_36451005.HP1_vs_HP2.IGV.png
+new
+genome __REPO_DIR__/quiz6/input/hg38_chr1_chr8_chr15.fa
+load __REPO_DIR__/quiz6/output/regions/region_5.chr1_240492916_240493438.HP1.bam
+load __REPO_DIR__/quiz6/output/regions/region_5.chr1_240492916_240493438.HP2.bam
+goto chr1:240492916-240493438
+expand
+scrollToTop
+snapshot region_5.chr1_240492916_240493438.HP1_vs_HP2.IGV.png
+exit

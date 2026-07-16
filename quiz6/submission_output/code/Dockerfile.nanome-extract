@@ -1,0 +1,16 @@
+FROM python:3.8-slim-bookworm
+
+RUN apt-get update \
+    && apt-get install --yes --no-install-recommends \
+        build-essential \
+        libffi-dev \
+        r-base-core \
+        samtools \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python -m pip install --no-cache-dir \
+    biopython==1.83 \
+    modbampy==0.10.0 \
+    pysam==0.23.3
+
+WORKDIR /work

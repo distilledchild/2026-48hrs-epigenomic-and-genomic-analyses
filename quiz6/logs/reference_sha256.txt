@@ -1,0 +1,1 @@
+0e345385f5b0b490d679f7139b9b5c4df60ac7d41715f01e6dec0df411f163f0  /Users/pete/Desktop/playground/2026-48hrs-epigenomic-and-genomic-analyses/quiz6/input/hg38_chr1_chr8_chr15.fa

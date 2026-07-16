@@ -1,0 +1,6 @@
+region_id	chrom	start_1based_inclusive	end_1based_inclusive	all_reads	HP1_reads	HP2_reads	untagged_reads
+region_1	chr8	37747474	37748570	50	31	15	4
+region_2	chr8	142670377	142670384	33	19	14	0
+region_3	chr15	23039853	23039919	13	5	7	1
+region_4	chr1	36450238	36451005	40	26	14	0
+region_5	chr1	240492916	240493438	40	20	20	0

@@ -1,0 +1,5 @@
+reads 3297
+HP_tagged 0
+PS_tagged 0
+MM_or_Mm_tagged 3297
+ML_or_Ml_tagged 3297

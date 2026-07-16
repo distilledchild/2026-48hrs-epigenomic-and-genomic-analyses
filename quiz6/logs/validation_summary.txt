@@ -1,0 +1,6 @@
+PASS: primary and independent R HP summaries agree within 1e-6 for all five regions
+PASS: all regional reads partition exactly into HP1, HP2, and untagged
+PASS: all 4,868 regional CpG calls lie inside the requested intervals and pass NANOME thresholds
+PASS: all 15 regional BAMs and indexes are present and nonempty
+PASS: five automated and five manual IGV screenshots validated: region_1.chr8_37747474_37748570.HP1_vs_HP2.IGV.png=1150x922, region_2.chr8_142670377_142670384.HP1_vs_HP2.IGV.png=1150x767, region_3.chr15_23039853_23039919.HP1_vs_HP2.IGV.png=1150x704, region_4.chr1_36450238_36451005.HP1_vs_HP2.IGV.png=1150x851, region_5.chr1_240492916_240493438.HP1_vs_HP2.IGV.png=1150x852, region_1.chr8_37747474_37748570.HP1_vs_HP2.IGV.screenshot.png=2562x1412, region_2.chr8_142670377_142670384.HP1_vs_HP2.IGV.screenshot.png=2559x1411, region_3.chr15_23039853_23039919.HP1_vs_HP2.IGV.screenshot.png=2560x1412, region_4.chr1_36450238_36451005.HP1_vs_HP2.IGV.screenshot.png=2561x1412, region_5.chr1_240492916_240493438.HP1_vs_HP2.IGV.screenshot.png=2559x1411
+WARN: region_1 contains two phase sets; aggregate HP labels require cautious interpretation

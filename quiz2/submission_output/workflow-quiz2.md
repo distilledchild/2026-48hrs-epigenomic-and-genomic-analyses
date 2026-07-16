@@ -168,7 +168,7 @@ less logs/${RUN_NAME}.log
 
 ## 8. List the final native HiC-Pro output files for submission
 
-The following files will be included in the final Quiz 2 submission.
+The following files are included in the `quiz2/submission_output/` folder.
 
 ### Documentation and code
 

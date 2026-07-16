@@ -1,0 +1,5 @@
+alteration_type	count
+mutation	2
+deletion	2
+insertion	2
+total_alterations	6

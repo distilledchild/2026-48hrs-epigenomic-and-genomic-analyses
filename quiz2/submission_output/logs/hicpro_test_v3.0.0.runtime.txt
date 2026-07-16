@@ -1,0 +1,7 @@
+start_utc=2026-07-16T02:14:40Z
+end_utc=2026-07-16T02:17:01Z
+elapsed_seconds=141
+image=nservant/hicpro:3.0.0
+image_id=sha256:4e34ba862d71e2cba57820bb32c86ece1fb97a142d8e2a316669c34d3943efa0
+run_name=hicpro_test_v3.0.0
+exit_status=0

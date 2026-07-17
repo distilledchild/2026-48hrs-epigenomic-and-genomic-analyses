@@ -37,3 +37,36 @@ zgrep -v '^#' input/test.anno.gtf.gz | head -3
 
 ```
 
+## 2. Run the R analysis
+
+The R script reads the compressed GTF file, parses the requested attributes,
+calculates the three final counts, and writes the four requested output files.
+
+```bash
+Rscript code/quiz3_parse_gtf.R
+```
+
+## 3. Final numbers
+
+```bash
+cat output/final_numbers.txt
+```
+
+```text
+metric                                      value
+unique_gene_id_starting_with_ENSG           60609
+unique_transcript_id_starting_with_ENST     108610
+unique_transcript_type                      42
+```
+
+## 4. Primary files to submit
+
+The following files are included in the `quiz3/submission_output/` folder.
+
+- `workflow-quiz3.md`: complete execution record and final numbers.
+- `code/quiz3_parse_gtf.R`: R code used to parse the GTF and generate the requested results.
+- `output/final_numbers.txt`: the three requested final counts.
+- `output/output1.txt`: unique `gene_id` values beginning with `ENSG`.
+- `output/output2.txt`: unique `gene_type` values.
+- `output/output3.txt`: unique `gene_type` values and the number of genes in each type.
+- `output/output4.txt`: unique miRNA `gene_name` values.

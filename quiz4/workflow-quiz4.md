@@ -60,3 +60,40 @@ Rscript code/quiz4_align_sequences.R
 # Step 2: count mutations, deletions, and insertions from the aligned files
 Rscript code/count-genetic.alterations.R
 ```
+
+## 3. Final alteration counts
+
+```bash
+cat output/genetic_alterations_summary.txt
+```
+
+```text
+alteration_type     count
+mutation            2
+deletion            2
+insertion           2
+total_alterations   6
+```
+
+The full alteration table, including alignment positions and bases, is saved in
+`output/genetic_alterations.txt`.
+
+## 4. Primary files to submit
+
+The following files are included in the `quiz4/submission_output/` folder.
+
+### Documentation and code
+
+- `workflow-quiz4.md`: complete execution record and final counts.
+- `code/quiz4_fasta_utils.R`: shared FASTA reading and writing functions.
+- `code/quiz4_align_sequences.R`: pairwise sequence alignment code.
+- `code/count-genetic.alterations.R`: code that reports mutations, deletions, and insertions.
+
+### Input and output files
+
+- `input/test.fasta`: test sequence supplied for the quiz.
+- `input/reference.fasta`: reference sequence supplied for the quiz.
+- `output/al-test.fasta`: aligned test sequence.
+- `output/al-reference.fasta`: aligned reference sequence.
+- `output/genetic_alterations.txt`: complete table of all detected alterations.
+- `output/genetic_alterations_summary.txt`: final alteration counts.

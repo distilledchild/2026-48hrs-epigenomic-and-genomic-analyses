@@ -92,3 +92,11 @@ tail -n +2 output/TEST.hg19.annotated.txt | cut -f1 | sort > ./tmp/output_ids.tx
 # check
 diff ./tmp/input_ids.txt ./tmp/output_ids.txt
 ```
+
+## 8. Primary files to submit
+
+The following files are included in the `quiz1/submission_output/` folder.
+
+- `workflow-quiz1.md`: installation record and the exact `annotatePeaks.pl` command used for the analysis.
+- `input/TEST.hg19.bed`: input BED file supplied for the quiz.
+- `output/TEST.hg19.annotated.txt`: HOMER `annotatePeaks.pl` output for hg19.

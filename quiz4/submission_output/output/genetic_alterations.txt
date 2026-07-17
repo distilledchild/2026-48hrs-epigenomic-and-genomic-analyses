@@ -1,0 +1,7 @@
+type	alignment_pos	reference_pos	test_pos	reference_base	test_base
+mutation	115	115	115	T	C
+mutation	405	405	405	T	A
+deletion	726	726	-	T	-
+deletion	727	727	-	T	-
+insertion	751	after_750	749	-	A
+insertion	752	after_750	750	-	A

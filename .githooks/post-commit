@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+repo_root="$(git rev-parse --show-toplevel)"
+destination="${OBSIDIAN_MARKDOWN_MIRROR:-/Users/pete/Desktop/playground/Obsidian Vault/interview/USC/2026-48hrs-epigenomic-and-genomic-analyses}"
+
+mkdir -p "${destination}"
+
+copied=0
+while IFS= read -r -d '' source_file; do
+  relative_path="${source_file#${repo_root}/}"
+  destination_file="${destination}/${relative_path}"
+
+  mkdir -p "$(dirname "${destination_file}")"
+  temporary_file="${destination_file}.tmp.$$"
+  cp -p "${source_file}" "${temporary_file}"
+  mv -f "${temporary_file}" "${destination_file}"
+  copied=$((copied + 1))
+done < <(
+  find "${repo_root}" \
+    -path "${repo_root}/.git" -prune -o \
+    -type f -name '*.md' -print0
+)
+
+printf 'Synced %d Markdown files to %s\n' "${copied}" "${destination}"

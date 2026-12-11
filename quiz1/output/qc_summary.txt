@@ -1,0 +1,13 @@
+check	value
+input_records	269
+output_records	269
+unique_input_variant_ids	269
+unique_output_variant_ids	269
+variant_id_sets_match	TRUE
+output_columns	19
+input_zero_width_intervals	269
+output_start_greater_than_end	269
+genome_build	hg19
+homer_version	v5.1
+perl_hash_seed	0
+perl_perturb_keys	0
